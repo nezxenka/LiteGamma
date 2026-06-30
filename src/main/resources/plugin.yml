@@ -1,0 +1,9 @@
+name: LiteGamma
+version: "${version}"
+main: jw.nezxenka.litegamma.LiteGamma
+author: ["nezxenka"]
+api-version: "1.16"
+depend:
+  - ProtocolLib
+commands:
+  litegamma:
